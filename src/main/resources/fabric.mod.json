@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "name": "Community Command",
   "environment": "client",
-  "entrypoints": { "client": ["de.community.CommunityMod"] },
+  "mixins": ["community.mixins.json"],
+  "entrypoints": { "client": ["de.community.CommunityMod", "de.community.ArcadeButtonRemover"] },
   "depends": {
     "fabricloader": ">=0.19.3",
     "minecraft": "~26.2",
